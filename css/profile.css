@@ -1,0 +1,46 @@
+
+#profile{
+  height: 450px;
+  width: 60%;
+  background-color: #d3d6e8;
+  display: flex;
+}
+#profile_top{
+  height:150px ;
+  width: 100%;
+  display: flex;
+  background-color: #74799f;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+#profile_top_left{
+ height:100% ;
+ width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+
+}
+#profile_top_right{
+display: flex;
+width: 40%;
+height: 150px;
+justify-content: center;
+float:right;
+}
+
+#profile_pic{
+  width: 60%;
+  height:80%;
+  float: right;
+}
+#profile input{
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 15px;
+}
+#profile_bottom{
+  height: 400px;
+  width:60% ;
+}
